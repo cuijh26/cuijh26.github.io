@@ -18,8 +18,8 @@ I am currently a second-year Ph.D. student at the [AI3 Institute](https://ai3.fu
 <div class="news-viewport" id="news-window" role="region" aria-label="News updates" tabindex="0">
 <ul class="news-timeline" id="news-list">
     <li class="news-item">
-        <time class="news-date" datetime="2026-11">November 2026</time>
-        <div class="news-text">Our work <a href="https://arxiv.org/abs/2611.07939">WAM-Sim0.1</a> is now available.</div>
+        <time class="news-date" datetime="2026-12">December 2026</time>
+        <div class="news-text">🎉🎉 <a href="https://arxiv.org/abs/2611.07939">WAM-Sim0.1</a> has been accepted to <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>.</div>
     </li>
     <li class="news-item">
         <time class="news-date" datetime="2026-02">February 2026</time>
@@ -82,7 +82,7 @@ I am currently a second-year Ph.D. student at the [AI3 Institute](https://ai3.fu
 
 <a class="paper-title" href="https://arxiv.org/abs/2611.07939">WAM-Sim0.1: World Anchored Memory Meets Online RL for Consistent and Realistic Driving Simulation</a>
 
-<div class="paper-venue">arXiv 2026</div>
+<div class="paper-venue">ICLR 2027</div>
 
 **Jiahao Cui<sup>\*</sup>**, Jiaye Li<sup>\*</sup>, Wenhao Zhang<sup>\*</sup>, Yaoyi Li<sup>\*</sup>, Shan Luan<sup>\*</sup>, Quanhui Tang, Jianhua Han, Lin Cheng, Hang Xu, Siyu Zhu<sup>†</sup>
 
