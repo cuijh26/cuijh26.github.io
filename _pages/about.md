@@ -47,16 +47,16 @@ I am currently a second-year Ph.D. student at the [AI3 Institute](https://ai3.fu
     <p>My research connects world models, vision-language-action models, and portrait video generation through diffusion, flow matching, and reinforcement learning.</p>
     <div class="research-topics">
         <a class="research-topic" href="#wam-sim">
-            <span class="research-topic-title">World Model <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="research-topic-title">Video World Model (WAM-Sim series) <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             <span class="research-topic-description">Persistent world-anchored memory and online RL for consistent, realistic driving simulation in WAM-Sim.</span>
         </a>
-        <a class="research-topic" href="#wam-diff">
+        <a class="research-topic" href="#hallo4">
+            <span class="research-topic-title">Portrait Video Generation (Hallo series) <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="research-topic-description">Audio-driven avatars with diffusion transformers and preference optimization in the Hallo series.</span>
+        </a>
+        <a class="research-topic" href="#wam-flow">
             <span class="research-topic-title">VLA <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             <span class="research-topic-description">Masked diffusion and flow matching for autonomous driving in WAM-Diff and WAM-Flow.</span>
-        </a>
-        <a class="research-topic" href="#hallo4">
-            <span class="research-topic-title">Portrait Video Generation <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-            <span class="research-topic-description">Audio-driven avatars with diffusion transformers and preference optimization in the Hallo series.</span>
         </a>
     </div>
 </aside>
@@ -92,58 +92,6 @@ I am currently a second-year Ph.D. student at the [AI3 Institute](https://ai3.fu
 </div>
 
 <p class="paper-summary">WAM-Sim combines persistent hierarchical memory with online flow-matching RL to improve long-horizon consistency and realism in driving simulation.</p>
-</div>
-</div>
-
-<!-- WAM-Diff -->
-<div class='paper-box' id="wam-diff">
-    <div class='paper-box-image'>
-        <div>
-            <img src='https://raw.githubusercontent.com/fudan-generative-vision/WAM-Diff/main/assets/main_arch.png' alt="WAM-Diff teaser" width="100%">
-        </div>
-    </div>
-<div class='paper-box-text' markdown="1">
-
-<a class="paper-title" href="https://arxiv.org/abs/2512.11872">WAM-Diff: A Masked Diffusion VLA Framework with MoE and Online Reinforcement Learning for Autonomous Driving</a>
-
-<div class="paper-venue">arXiv 2026</div>
-
-Mingwang Xu<sup>\*</sup>, **Jiahao Cui<sup>\*</sup>**, Feipeng Cai<sup>\*</sup>, Hanlin Shang<sup>\*</sup>, Zhihao Zhu, Shan Luan, Yifang Xu, Neng Zhang, Yaoyi Li, Jia Cai, Siyu Zhu
-
-<div class="paper-links">
-    <a class="paper-link" href="https://arxiv.org/abs/2512.11872">paper</a>
-    <a class="paper-link paper-code" href="https://github.com/fudan-generative-vision/WAM-Diff" data-repo="fudan-generative-vision/WAM-Diff" aria-label="WAM-Diff code on GitHub">
-        code <i class="fab fa-github" aria-hidden="true"></i><span class="github-stars-count" hidden></span>
-    </a>
-</div>
-
-<p class="paper-summary">WAM-Diff is a masked-diffusion VLA framework for autonomous driving, achieving 91.0 PDMS on NAVSIM-v1 and 89.7 EPDMS on NAVSIM-v2.</p>
-</div>
-</div>
-
-<!-- WAM-Flow -->
-<div class='paper-box'>
-    <div class='paper-box-image'>
-        <div>
-            <img src='https://raw.githubusercontent.com/fudan-generative-vision/WAM-Flow/main/assets/Figure_1.png' alt="WAM-Flow teaser" width="100%">
-        </div>
-    </div>
-<div class='paper-box-text' markdown="1">
-
-<a class="paper-title" href="https://arxiv.org/abs/2512.06112">WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving</a>
-
-<div class="paper-venue">CVPR 2026</div>
-
-Yifang Xu<sup>\*</sup>, **Jiahao Cui<sup>\*</sup>**, Zhihao Zhu<sup>\*</sup>, Hanlin Shang, Shan Luan, Mingwang Xu, Feipeng Cai, Neng Zhang, Yaoyi Li, Jia Cai, Siyu Zhu
-
-<div class="paper-links">
-    <a class="paper-link" href="https://arxiv.org/abs/2512.06112">paper</a>
-    <a class="paper-link paper-code" href="https://github.com/fudan-generative-vision/WAM-Flow" data-repo="fudan-generative-vision/WAM-Flow" aria-label="WAM-Flow code on GitHub">
-        code <i class="fab fa-github" aria-hidden="true"></i><span class="github-stars-count" hidden></span>
-    </a>
-</div>
-
-<p class="paper-summary">WAM-Flow is a VLA planner that uses discrete flow matching for parallel coarse-to-fine trajectory generation, achieving 90.3 PDMS on NAVSIM v1.</p>
 </div>
 </div>
 
@@ -231,6 +179,58 @@ Yifang Xu<sup>\*</sup>, **Jiahao Cui<sup>\*</sup>**, Zhihao Zhu<sup>\*</sup>, Ha
 </div>
 
 <p class="paper-summary">A new avatar video generative model capable of generating stunning 4K resolution videos for up to 1 hour!</p>
+</div>
+</div>
+
+<!-- WAM-Flow -->
+<div class='paper-box' id="wam-flow">
+    <div class='paper-box-image'>
+        <div>
+            <img src='https://raw.githubusercontent.com/fudan-generative-vision/WAM-Flow/main/assets/Figure_1.png' alt="WAM-Flow teaser" width="100%">
+        </div>
+    </div>
+<div class='paper-box-text' markdown="1">
+
+<a class="paper-title" href="https://arxiv.org/abs/2512.06112">WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving</a>
+
+<div class="paper-venue">CVPR 2026</div>
+
+Yifang Xu<sup>\*</sup>, **Jiahao Cui<sup>\*</sup>**, Zhihao Zhu<sup>\*</sup>, Hanlin Shang, Shan Luan, Mingwang Xu, Feipeng Cai, Neng Zhang, Yaoyi Li, Jia Cai, Siyu Zhu
+
+<div class="paper-links">
+    <a class="paper-link" href="https://arxiv.org/abs/2512.06112">paper</a>
+    <a class="paper-link paper-code" href="https://github.com/fudan-generative-vision/WAM-Flow" data-repo="fudan-generative-vision/WAM-Flow" aria-label="WAM-Flow code on GitHub">
+        code <i class="fab fa-github" aria-hidden="true"></i><span class="github-stars-count" hidden></span>
+    </a>
+</div>
+
+<p class="paper-summary">WAM-Flow is a VLA planner that uses discrete flow matching for parallel coarse-to-fine trajectory generation, achieving 90.3 PDMS on NAVSIM v1.</p>
+</div>
+</div>
+
+<!-- WAM-Diff -->
+<div class='paper-box' id="wam-diff">
+    <div class='paper-box-image'>
+        <div>
+            <img src='https://raw.githubusercontent.com/fudan-generative-vision/WAM-Diff/main/assets/main_arch.png' alt="WAM-Diff teaser" width="100%">
+        </div>
+    </div>
+<div class='paper-box-text' markdown="1">
+
+<a class="paper-title" href="https://arxiv.org/abs/2512.11872">WAM-Diff: A Masked Diffusion VLA Framework with MoE and Online Reinforcement Learning for Autonomous Driving</a>
+
+<div class="paper-venue">arXiv 2026</div>
+
+Mingwang Xu<sup>\*</sup>, **Jiahao Cui<sup>\*</sup>**, Feipeng Cai<sup>\*</sup>, Hanlin Shang<sup>\*</sup>, Zhihao Zhu, Shan Luan, Yifang Xu, Neng Zhang, Yaoyi Li, Jia Cai, Siyu Zhu
+
+<div class="paper-links">
+    <a class="paper-link" href="https://arxiv.org/abs/2512.11872">paper</a>
+    <a class="paper-link paper-code" href="https://github.com/fudan-generative-vision/WAM-Diff" data-repo="fudan-generative-vision/WAM-Diff" aria-label="WAM-Diff code on GitHub">
+        code <i class="fab fa-github" aria-hidden="true"></i><span class="github-stars-count" hidden></span>
+    </a>
+</div>
+
+<p class="paper-summary">WAM-Diff is a masked-diffusion VLA framework for autonomous driving, achieving 91.0 PDMS on NAVSIM-v1 and 89.7 EPDMS on NAVSIM-v2.</p>
 </div>
 </div>
 
